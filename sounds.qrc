@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/sfx">
+        <file>sounds/bigSFX.MP3</file>
+        <file>sounds/blackSFX.MP3</file>
+        <file>sounds/effcet_ui_button.ogg</file>
+        <file>sounds/gamebgm.mp3</file>
+        <file>sounds/winbgm.mp3</file>
+        <file>sounds/effcet_sfx_levelup.ogg</file>
+        <file>sounds/effcet_sfx_playershoot.ogg</file>
+        <file>sounds/effect_hurt.Ogg</file>
+        <file>sounds/bossSFX.ogg</file>
+        <file>sounds/orangeSFX.MP3</file>
+    </qresource>
+</RCC>

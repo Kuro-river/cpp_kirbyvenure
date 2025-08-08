@@ -1,0 +1,97 @@
+<RCC>
+    <qresource prefix="/roles">
+        <file>imgs/roles/enemy1.png</file>
+        <file>imgs/roles/enemy1-mir.png</file>
+        <file>imgs/roles/enemy2.png</file>
+        <file>imgs/roles/enemy2-mir.png</file>
+        <file>imgs/roles/enemy3.png</file>
+        <file>imgs/roles/enemy3-mir.png</file>
+        <file>imgs/roles/enemy4.png</file>
+        <file>imgs/roles/enemy4-mir.png</file>
+        <file>imgs/roles/enemy5.png</file>
+        <file>imgs/roles/enemy5-mir.png</file>
+        <file>imgs/roles/player_kirby1.png</file>
+        <file>imgs/roles/player_kirby1-invincible.png</file>
+        <file>imgs/roles/player_kirby1-invincible-mir.png</file>
+        <file>imgs/roles/player_kirby1-mir.png</file>
+        <file>imgs/roles/player_kirby2.png</file>
+        <file>imgs/roles/player_kirby2-invincible.png</file>
+        <file>imgs/roles/player_kirby2-invincible-mir.png</file>
+        <file>imgs/roles/player_kirby2-mir.png</file>
+        <file>imgs/roles/player_kirby3.png</file>
+        <file>imgs/roles/player_kirby3-invincible.png</file>
+        <file>imgs/roles/player_kirby3-invincible-mir.png</file>
+        <file>imgs/roles/player_kirby3-mir.png</file>
+        <file>imgs/roles/player_waddle1.png</file>
+        <file>imgs/roles/player_waddle1-invincible.png</file>
+        <file>imgs/roles/player_waddle1-invincible-mir.png</file>
+        <file>imgs/roles/player_waddle1-mir.png</file>
+        <file>imgs/roles/player_waddle2.png</file>
+        <file>imgs/roles/player_waddle2-invincible.png</file>
+        <file>imgs/roles/player_waddle2-invincible-mir.png</file>
+        <file>imgs/roles/player_waddle2-mir.png</file>
+        <file>imgs/roles/player_waddle3.png</file>
+        <file>imgs/roles/player_waddle3-invincible.png</file>
+        <file>imgs/roles/player_waddle3-invincible-mir.png</file>
+        <file>imgs/roles/player_waddle3-mir.png</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file>imgs/windowicon.png</file>
+        <file>imgs/cursor.png</file>
+        <file>imgs/pausebtn.png</file>
+        <file>imgs/kirby_bullet.png</file>
+        <file>imgs/waddle_bullet.png</file>
+        <file>imgs/enemybulletsample.png</file>
+        <file>imgs/bomb.png</file>
+        <file>imgs/expball.png</file>
+    </qresource>
+    <qresource prefix="/backgrounds">
+        <file>imgs/StartBackgroud.jpg</file>
+        <file>imgs/GameBackground.jpg</file>
+        <file>imgs/grayBackground.png</file>
+        <file>imgs/gamewinbackground.jpg</file>
+        <file>imgs/gameloseback.jpg</file>
+    </qresource>
+    <qresource prefix="/ui">
+        <file>imgs/ui/backBtn.png</file>
+        <file>imgs/ui/checkRecordBtn.png</file>
+        <file>imgs/ui/continueBtn.png</file>
+        <file>imgs/ui/detailBtn.png</file>
+        <file>imgs/ui/wintext.jpg</file>
+        <file>imgs/ui/losetext.jpg</file>
+        <file>imgs/propertiesicons.png</file>
+        <file>imgs/ui/details.jpg</file>
+        <file>imgs/ui/exitBtn.png</file>
+        <file>imgs/ui/onceMoreBtn.png</file>
+        <file>imgs/ui/startBtn.png</file>
+        <file>imgs/ui/kirbyBtn.jpg</file>
+        <file>imgs/ui/waddleBtn.jpg</file>
+    </qresource>
+    <qresource prefix="/"/>
+    <qresource prefix="/items">
+        <file>imgs/items/itemicon0.png</file>
+        <file>imgs/items/itemicon1.png</file>
+        <file>imgs/items/itemicon2.png</file>
+        <file>imgs/items/itemicon3.png</file>
+        <file>imgs/items/itemicon4.png</file>
+        <file>imgs/items/itemicon5.png</file>
+        <file>imgs/items/itemicon6.png</file>
+        <file>imgs/items/itemicon7.png</file>
+        <file>imgs/items/itemicon8.png</file>
+        <file>imgs/items/itemicon9.png</file>
+        <file>imgs/items/itemicon10.png</file>
+        <file>imgs/items/itemicon11.png</file>
+        <file>imgs/items/itemicon12.png</file>
+        <file>imgs/items/itemicon13.png</file>
+        <file>imgs/items/itemicon14.png</file>
+        <file>imgs/items/itemicon15.png</file>
+        <file>imgs/items/itemicon16.png</file>
+        <file>imgs/items/itemicon17.png</file>
+        <file>imgs/items/itemicon18.png</file>
+        <file>imgs/items/itemicon19.png</file>
+        <file>imgs/items/itemicon20.png</file>
+        <file>imgs/items/itemicon21.png</file>
+        <file>imgs/items/itemicon22.png</file>
+        <file>imgs/items/itemicon23.png</file>
+    </qresource>
+</RCC>
